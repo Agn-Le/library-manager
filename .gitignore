@@ -1,0 +1,30 @@
+# ===========================================
+# .gitignore - pliki ignorowane przez Git
+# ===========================================
+
+# Folder target (skompilowane pliki Maven)
+target/
+
+# Pliki IDE - IntelliJ IDEA
+.idea/
+*.iml
+
+# Pliki IDE - Eclipse
+.settings/
+.project
+.classpath
+
+# Pliki IDE - NetBeans
+nbproject/
+build/
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+
+# Pliki logów
+*.log
+
+# Pliki tymczasowe
+*.tmp
+*.swp
