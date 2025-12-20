@@ -10,7 +10,7 @@ import lombok.ToString;
 @AllArgsConstructor
 @ToString
 public class Book {
-    private int id;             // Unikalny identyfikator książki
-    private String title;       // Tytuł książki
-    private String author;      // Autor książki
+    private int id;
+    private String title;
+    private String author;
 }

@@ -13,9 +13,9 @@ public class GUI implements IGUI {
 
     private final Scanner scanner;
 
-    // ============================================
-    // METODY LOGOWANIA
-    // ============================================
+    // ===========
+    // LOGOWANIE
+    // ================
 
     @Override
     public String readLogin() {
@@ -44,9 +44,9 @@ public class GUI implements IGUI {
         System.out.println("========================================\n");
     }
 
-    // ============================================
+    // ================
     // MENU GŁÓWNE
-    // ============================================
+    // =============
 
     @Override
     public String showUserMenuAndRead() {
@@ -78,9 +78,9 @@ public class GUI implements IGUI {
         System.out.println("\n!!! Nieprawidlowa opcja. Sprobuj ponownie. !!!\n");
     }
 
-    // ============================================
+    // ==============
     // WYŚWIETLANIE KSIĄŻEK
-    // ============================================
+    // ===================
 
     @Override
     public void showBooks(List<Book> books) {
@@ -99,9 +99,9 @@ public class GUI implements IGUI {
         System.out.println("\n--- Nie znaleziono zadnych ksiazek ---\n");
     }
 
-    // ============================================
+    // ===========
     // WYSZUKIWANIE
-    // ============================================
+    // =============
 
     @Override
     public String showSearchMenuAndRead() {
@@ -120,9 +120,9 @@ public class GUI implements IGUI {
         return this.scanner.nextLine();
     }
 
-    // ============================================
-    // OPERACJE ADMINA
-    // ============================================
+    // ===============
+    // ADMINA
+    // ===============
 
     @Override
     public Book readNewBookData() {

@@ -25,9 +25,9 @@ public class Core implements ICore {
 
         while (running) {
 
-            // ========================================
+            // ============
             // LOGOWANIE
-            // ========================================
+            // ==========
 
             boolean isAuthenticated = false;
 
@@ -51,9 +51,9 @@ public class Core implements ICore {
             User loggedUser = authenticator.getLoggedUser();
             gui.showWelcomeMessage(loggedUser.getLogin(), loggedUser.getRole().toString());
 
-            // ========================================
+            // ===============
             // MENU GŁÓWNE
-            // ========================================
+            // =============
 
             boolean loggedIn = true;
 
